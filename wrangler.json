@@ -1,7 +1,8 @@
 {
-  "name": "morning-poetry-2cf8",
-  "compatibility_date": "2026-04-12",
-  "assets": {
-    "directory": "."
-  }
+  "name":"morning-poetry-2cf8",
+  "compatibility_date":"2026-12-19",
+  "main":"worker.mjs",
+  "assets":{"directory":"./public","binding":"ASSETS","run_worker_first":true},
+  "send_email":[{"name":"EMAIL"}],
+  "ratelimits":[{"name":"LIMIT","namespace_id":"261219","simple":{"limit":5,"period":60}}]
 }
